@@ -1,0 +1,1 @@
+print("Nadia, I saw your yellow scarf at 7:42, but the route 18 fare machine had just spat a metre of blank receipts into my lap, dispatch was shouting about the depot gate, and by the time I had cleared the pedals we were level with the bakery, where braking would have sent Mrs Chen's pram into the luggage rack.")
